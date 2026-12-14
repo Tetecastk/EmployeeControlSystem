@@ -41,6 +41,9 @@
   "overrides": {
     "execa": {
       "cross-spawn": "6.0.10"
+    },
+    "chokidar": {
+      "fsevents": "1.2.13"
     }
   }
 }
